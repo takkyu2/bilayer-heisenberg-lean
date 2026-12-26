@@ -1,0 +1,24 @@
+Rigorous Néel Order and Rung-Singlet Gap in the Bilayer Square-Lattice Spin-1/2 Heisenberg Model (Lean 4 Formalization)
+Copyright 2026 Kou Misaki (Sakana AI)
+
+This product includes software developed by Kou Misaki (Sakana AI), licensed
+under the Apache License, Version 2.0 (see LICENSE).
+
+Attribution for reused and adapted Apache-2.0 modules:
+
+1. Selected finite-volume, Pauli-commutator, Ward-identity, reflection-positivity,
+   Gaussian-domination, and bulk-compactness modules in `Spec.lean` and `Bilayer/`
+   are adapted for weighted five-bond bilayer graphs from
+   `takkyu2/honeycomb-neel-lean`
+   (https://github.com/takkyu2/honeycomb-neel-lean,
+   Zenodo: https://doi.org/10.5281/zenodo.25307449),
+   licensed under the Apache License, Version 2.0.
+
+2. The single-layer isotropic square-lattice modules in `Single/XY/` and
+   `Single/XXZ/`, the Gram-matrix verification utilities in `Bilayer/Gram/`, and
+   parts of the bilayer strip-transfer and two-layer commutator architecture in
+   `Bilayer/Ladder/` and `Bilayer/Duplex/` are reused or adapted from
+   `takkyu2/square-xxz-lean`
+   (https://github.com/takkyu2/square-xxz-lean,
+   Zenodo: https://doi.org/10.5281/zenodo.25539691),
+   licensed under the Apache License, Version 2.0.

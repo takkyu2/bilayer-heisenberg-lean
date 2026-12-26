@@ -1,0 +1,69 @@
+module
+
+public import Bilayer.Slices.Error
+
+@[expose] public section
+noncomputable section
+open Classical Finset Filter Topology
+open scoped Matrix ComplexConjugate
+
+namespace Bilayer.Triplet.Cluster.Diagram.Slices
+open Function Translation Compact Weighted Spin Corner Paths
+
+/-! # Gap test with an arbitrary mask of retained products -/
+
+variable {n j m mask : ℕ} {s : Units} {c : Chart} {z g t : ℝ}
+
+variable {a b : Item} {V W X Y Z : Plan} {u v : BellVec n}
+
+variable {L : Records} {k : ℕ} {F : ℕ → Rows}
+
+/-! # The two-stage comparison with the variable barrier -/
+
+theorem gap_mask (hs : limited c) (hc : c.Fits n) (hn : 0 < n)
+    {p₀ U a₀ b₀ R V₀ K J₀ G M H : ℝ} (hG : 0 < G)
+    (hu₀ : Domain s z (1/(48*G))) (hb : 0 ≤ b₀) (hR : 0 < R)
+    (htest : Sloped z U p₀ a₀ b₀ R V₀ K J₀ M)
+    {v' : List (ℕ × ℕ)}
+    (hi : Ready c (initial c v')) (hp : Ready c L)
+    (hscale : 1152*s.limit^2 = p₀)
+    (hrow : ∃ (e : Record) (T : Records), L = e :: T ∧ actualPaths n e ∧
+      12*stake z p₀ ≤ cash (sumPlan s (xs [e])))
+    (hm : bounded m (raw (complete c v' L)))
+    (hu : rate v' s.limit ≤ U) {A B : ℕ}
+    (hsize : sumPlan s (xs L) ≤ A ∧ sumPlan s (ws L) ≤ B)
+    (hA : cash A ≤ a₀) (hB : cash B ≤ b₀)
+    (hf : LocalMatch k F (kernelPlan m (complete c v' L)))
+    {f : ℕ → ℕ} {r' : ℕ}
+    (hl : ∀ j ≤ m, Covered c s (complete c v' L) (retain m mask (response m k F (complete c v' L))) j (f j))
+    (hr : sumPlan s (reject m mask (response m k F (complete c v' L))) ≤ r')
+    (hmin : ∀ w ∈ Set.Ioc (0:ℝ) (1/(48*G)), H + M*(U-rate v' w) ≤ (48*w)⁻¹)
+    (he : cash (expense f m r')/24 + V₀*R < H*R)
+    (hg : G ≤ g) {ψ : Wave (box n g)} (hψ : Ground (box n g) ψ) :
+    RayleighGap (box n g) ψ (g-K) := by
+  obtain ⟨e,T,rfl,ho,he₀⟩ := hrow
+  have hg₀ := hG.trans_le hg
+  let t := (48*g)⁻¹
+  have ht : 0 < t := by unfold t; positivity
+  have het : t⁻¹ = 48*g := inv_inv _
+  have hg₁ : t ≤ 1/(48*G) := by
+    unfold t
+    rw [← one_div]
+    exact one_div_le_one_div_of_le (by positivity : 0 < 48*G)
+      (mul_le_mul_of_nonneg_left hg (by norm_num))
+  have hmax := hg₁.trans hu₀.le
+  refine stable_sloped (u:=rate v') (E:=cash (expense f m r')/24) hn hu₀.pos hg₀ ht het (within_expand hm) hb hR
+    htest ?_ ?_ hψ
+  · intro w hw
+    have hr₀ := mul_le_mul_of_nonneg_right (hmin w ⟨hw.1,hw.2.trans hg₁⟩) hR.le
+    linarith only [he,hr₀]
+  intro w hw
+  have ht' := hw.2.trans hmax
+  have h : Domain s z w := ⟨hu₀.pos,hu₀.val,hu₀.p,hu₀.qpos,hu₀.denom,hw.1.le,ht'⟩
+  refine ⟨⟨rate_nonneg _ hw.1.le,(rate_mono v' hw.1.le ht').trans hu⟩,
+    improved hs hc hn h v' hp ((cash_mono hsize.1).trans hA) ((cash_mono hsize.2).trans hB) ho hscale he₀,
+    error (hi.append hp) hs hc h hw.1 ?_ hm hf hl hr⟩
+  rw [mul_inv]
+  ring
+
+end Bilayer.Triplet.Cluster.Diagram.Slices

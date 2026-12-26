@@ -1,0 +1,56 @@
+module
+
+public import Bilayer.Paths.Sum
+
+@[expose] public section
+noncomputable section
+open Classical Finset Filter Topology
+open scoped Matrix ComplexConjugate
+
+namespace Bilayer.Triplet.Cluster.Paths
+open Function Translation Spin Corner
+
+
+variable {n : ℕ} {i j k f : Rung n} {M S : Finset (Rung n)}
+variable {C Y : BellVec n}
+variable {z u A B : ℝ}
+
+/-! # The two transfer estimates and the trace term -/
+
+variable {v : ℝ}
+
+theorem new_root (hn : 0 < n) (hz : 0 < z) (hz' : z^2 ≤ 1/2)
+    (hu : 0 ≤ u) (hu' : u ≤ 1/4) (hv : 0 ≤ v) (hv' : v ≤ 1/32)
+    (ha : 18*stake z v ≤ A) (hb : 0 ≤ B)
+    (hy : Lies M Y) (hi : i ∈ M) :
+    (∑ j ∈ links i, billRest z u v A B M Y i j) + total (∑ j ∈ links i, carry z u v M Y i j) ≤
+      reduced z u v A B (degree M i) * total Y := by
+  have hm := root_move hn hz hu hy hi
+  have hp := movement hn hz hv hv' hy hi
+  unfold billRest carry
+  simp only [sum_sub_distrib,sum_add_distrib]
+  refine (add_le_add le_rfl ((total_add _ _).trans (add_le_add (total_add _ _) le_rfl))).trans ?_
+  suffices h : (∑ j ∈ links i, Spin.toll z u A B M Y i j) + total (∑ j ∈ links i, keep u M Y i j) -
+      (rebate u (degree M i) + gain v (degree M i)) *
+        (∑ j ∈ links i ∩ M, total (tracePair i j Y)) ≤
+        (Corner.bound z u A B (degree M i) - gain v (degree M i) *
+          Real.sqrt ((degree M i:ℝ)*(degree M i+2))) * total Y by
+    unfold reduced
+    linarith only [h,hm,hp]
+  have he : (links i \ M).card = 4 - degree M i := by
+    rw [card_sdiff,link_count hn,inter_comm,degree]
+  have hd : ((links i \ M).card : ℝ) = 4 - degree M i := by
+    rw [he,Nat.cast_sub (degree_le hn M i)]
+    norm_num
+  have hne : i ∉ links i ∩ M := fun h => link_ne (mem_inter.mp h).1 rfl
+  have hstar := joint_star hu hu' (price_left hz hz' hu hv ha hb (degree_le hn M i))
+    hne (degree_le hn M i) hy hi inter_subset_right
+  simp only [Spin.toll,keep,ite_eq_left hi]
+  rw [sum_ite,← sum_filter,show {x ∈ links i | x ∈ M} = links i ∩ M by ext; simp,← sdiff_eq_filter]
+  simp only [sum_add_distrib,← mul_sum,sum_const,nsmul_eq_mul]
+  rw [show #(links i ∩ M) = degree M i from rfl,hd,Corner.bound,Spin.tight]
+  change total _ + _ * _ ≤ (↑(degree M i)*Spin.shift + rootTerm u (degree M i) +
+    _ * Real.sqrt ((degree M i:ℝ)*(degree M i+2))) * _ at hstar
+  linarith only [hstar]
+
+end Bilayer.Triplet.Cluster.Paths

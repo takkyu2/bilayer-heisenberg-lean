@@ -1,0 +1,20 @@
+module
+
+public import Bilayer.Paired.Forward.Proofs.Data17
+
+@[expose] public section
+noncomputable section
+
+namespace Bilayer.Triplet.Cluster.Stamp.Paired.Forward.Proofs
+open Diagram Diagram.Compact Diagram.Weighted Packets.Folio
+open Long (lo hi)
+
+set_option maxRecDepth 1000000
+set_option maxHeartbeats 0
+set_option Elab.async false
+
+theorem checked17 : group17.map (Packets.Folio.charge (reduced measure) 5 lo hi) = bill17 := by
+  apply Packets.Folio.matched
+  decide +kernel
+
+end Bilayer.Triplet.Cluster.Stamp.Paired.Forward.Proofs

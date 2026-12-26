@@ -1,0 +1,27 @@
+module
+
+public import Bilayer.Seventh.LongUnit
+
+@[expose] public section
+noncomputable section
+open Classical Finset Filter Topology
+open scoped Matrix ComplexConjugate
+
+namespace Bilayer.Triplet.Cluster.Stamp
+open Function Diagram Diagram.Compact Diagram.Weighted Diagram.Overlap Marker
+
+
+open Slices.Wide6
+
+set_option maxRecDepth 1000000
+set_option maxHeartbeats 0
+set_option Elab.async false
+
+namespace Long
+
+theorem pos5 : checkTerms (reduced measure) 5 lo hi
+    (mergeTerms (gathered (prefixRows measure pos 5))) coupon = true := by decide +kernel
+
+end Long
+
+end Bilayer.Triplet.Cluster.Stamp

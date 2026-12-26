@@ -1,0 +1,1022 @@
+module
+
+public import Bilayer.Duplex.Price
+public import Bilayer.Iris.Trace.AreaD0X0Y0P0Q0
+public import Bilayer.Iris.Trace.AreaD0X1Y0P0Q0
+public import Bilayer.Iris.Trace.AreaD0X1Y1P0Q0
+public import Bilayer.Iris.Trace.AreaD0X2Y0P0Q0
+public import Bilayer.Iris.Trace.AreaD0X2Y1P0Q0
+public import Bilayer.Iris.Trace.AreaD0X2Y2P0Q0
+public import Bilayer.Iris.Trace.AreaD0X3Y0P0Q0
+public import Bilayer.Iris.Trace.AreaD0X3Y1P0Q0
+public import Bilayer.Iris.Trace.AreaD0X3Y2P0Q0
+public import Bilayer.Iris.Trace.AreaD0X3Y3P0Q0
+public import Bilayer.Iris.Trace.AreaD0X4Y0P0Q0
+public import Bilayer.Iris.Trace.AreaD0X4Y1P0Q0
+public import Bilayer.Iris.Trace.AreaD0X4Y2P0Q0
+public import Bilayer.Iris.Trace.AreaD0X4Y3P0Q0
+public import Bilayer.Iris.Trace.AreaD0X4Y4P0Q0
+public import Bilayer.Iris.Trace.AreaD0X5Y0P0Q0
+public import Bilayer.Iris.Trace.AreaD0X5Y1P0Q0
+public import Bilayer.Iris.Trace.AreaD0X5Y2P0Q0
+public import Bilayer.Iris.Trace.AreaD0X5Y3P0Q0
+public import Bilayer.Iris.Trace.AreaD0X5Y4P0Q0
+public import Bilayer.Iris.Trace.AreaD0X5Y5P0Q0
+public import Bilayer.Iris.Trace.AreaD0X6Y0P0Q0
+public import Bilayer.Iris.Trace.AreaD0X6Y1P0Q0
+public import Bilayer.Iris.Trace.AreaD0X6Y2P0Q0
+public import Bilayer.Iris.Trace.AreaD0X6Y3P0Q0
+public import Bilayer.Iris.Trace.AreaD0X6Y4P0Q0
+public import Bilayer.Iris.Trace.AreaD0X6Y5P0Q0
+public import Bilayer.Iris.Trace.AreaD0X6Y6P0Q0
+public import Bilayer.Iris.Trace.AreaD0X7Y0P0Q0
+public import Bilayer.Iris.Trace.AreaD0X7Y1P0Q0
+public import Bilayer.Iris.Trace.AreaD0X7Y2P0Q0
+public import Bilayer.Iris.Trace.AreaD0X7Y3P0Q0
+public import Bilayer.Iris.Trace.AreaD0X7Y4P0Q0
+public import Bilayer.Iris.Trace.AreaD0X7Y5P0Q0
+public import Bilayer.Iris.Trace.AreaD0X7Y6P0Q0
+public import Bilayer.Iris.Trace.AreaD0X7Y7P0Q0
+public import Bilayer.Iris.Trace.AreaD0X8Y0P0Q0
+public import Bilayer.Iris.Trace.AreaD0X8Y1P0Q0
+public import Bilayer.Iris.Trace.AreaD0X8Y2P0Q0
+public import Bilayer.Iris.Trace.AreaD0X8Y3P0Q0
+public import Bilayer.Iris.Trace.AreaD0X8Y4P0Q0
+public import Bilayer.Iris.Trace.AreaD0X8Y5P0Q0
+public import Bilayer.Iris.Trace.AreaD0X8Y6P0Q0
+public import Bilayer.Iris.Trace.AreaD0X8Y7P0Q0
+public import Bilayer.Iris.Trace.AreaD0X8Y8P0Q0
+public import Bilayer.Iris.Trace.AreaD0X9Y0P0Q0
+public import Bilayer.Iris.Trace.AreaD0X9Y1P0Q0
+public import Bilayer.Iris.Trace.AreaD0X9Y2P0Q0
+public import Bilayer.Iris.Trace.AreaD0X9Y3P0Q0
+public import Bilayer.Iris.Trace.AreaD0X9Y4P0Q0
+public import Bilayer.Iris.Trace.AreaD0X9Y5P0Q0
+public import Bilayer.Iris.Trace.AreaD0X9Y6P0Q0
+public import Bilayer.Iris.Trace.AreaD0X9Y7P0Q0
+public import Bilayer.Iris.Trace.AreaD0X9Y8P0Q0
+public import Bilayer.Iris.Trace.AreaD0X9Y9P0Q0
+public import Bilayer.Iris.Trace.AreaD0X10Y0P0Q0
+public import Bilayer.Iris.Trace.AreaD0X10Y1P0Q0
+public import Bilayer.Iris.Trace.AreaD0X10Y2P0Q0
+public import Bilayer.Iris.Trace.AreaD0X10Y3P0Q0
+public import Bilayer.Iris.Trace.AreaD0X10Y4P0Q0
+public import Bilayer.Iris.Trace.AreaD0X10Y5P0Q0
+public import Bilayer.Iris.Trace.AreaD0X10Y6P0Q0
+public import Bilayer.Iris.Trace.AreaD0X10Y7P0Q0
+public import Bilayer.Iris.Trace.AreaD0X10Y8P0Q0
+public import Bilayer.Iris.Trace.AreaD0X11Y0P0Q0
+public import Bilayer.Iris.Trace.AreaD0X11Y1P0Q0
+public import Bilayer.Iris.Trace.AreaD0X11Y2P0Q0
+public import Bilayer.Iris.Trace.AreaD0X11Y3P0Q0
+public import Bilayer.Iris.Trace.AreaD0X11Y4P0Q0
+public import Bilayer.Iris.Trace.AreaD0X11Y5P0Q0
+public import Bilayer.Iris.Trace.AreaD0X11Y6P0Q0
+public import Bilayer.Iris.Trace.AreaD0X11Y7P0Q0
+public import Bilayer.Iris.Trace.AreaD0X12Y0P0Q0
+public import Bilayer.Iris.Trace.AreaD0X12Y1P0Q0
+public import Bilayer.Iris.Trace.AreaD0X12Y2P0Q0
+public import Bilayer.Iris.Trace.AreaD0X12Y3P0Q0
+public import Bilayer.Iris.Trace.AreaD0X12Y4P0Q0
+public import Bilayer.Iris.Trace.AreaD0X12Y5P0Q0
+public import Bilayer.Iris.Trace.AreaD0X12Y6P0Q0
+public import Bilayer.Iris.Trace.AreaD0X13Y0P0Q0
+public import Bilayer.Iris.Trace.AreaD0X13Y1P0Q0
+public import Bilayer.Iris.Trace.AreaD0X13Y2P0Q0
+public import Bilayer.Iris.Trace.AreaD0X13Y3P0Q0
+public import Bilayer.Iris.Trace.AreaD0X13Y4P0Q0
+public import Bilayer.Iris.Trace.AreaD0X13Y5P0Q0
+public import Bilayer.Iris.Trace.AreaD0X14Y0P0Q0
+public import Bilayer.Iris.Trace.AreaD0X14Y1P0Q0
+public import Bilayer.Iris.Trace.AreaD0X14Y2P0Q0
+public import Bilayer.Iris.Trace.AreaD0X14Y3P0Q0
+public import Bilayer.Iris.Trace.AreaD0X14Y4P0Q0
+public import Bilayer.Iris.Trace.AreaD0X15Y0P0Q0
+public import Bilayer.Iris.Trace.AreaD0X15Y1P0Q0
+public import Bilayer.Iris.Trace.AreaD0X15Y2P0Q0
+public import Bilayer.Iris.Trace.AreaD0X15Y3P0Q0
+public import Bilayer.Iris.Trace.AreaD0X16Y0P0Q0
+public import Bilayer.Iris.Trace.AreaD0X16Y1P0Q0
+public import Bilayer.Iris.Trace.AreaD0X16Y2P0Q0
+public import Bilayer.Iris.Trace.AreaD0X17Y0P0Q0
+public import Bilayer.Iris.Trace.AreaD0X17Y1P0Q0
+public import Bilayer.Iris.Trace.AreaD0X18Y0P0Q0
+
+/- Generated by scripts.iris_derivative. -/
+@[expose] public section
+noncomputable section
+namespace XY.Square.Layers.Both.Sheet.Trace
+
+set_option Elab.async false
+set_option maxHeartbeats 200000000
+set_option maxRecDepth 60000
+set_option linter.style.longLine false
+
+def chargeD0X0Y0 : Series :=
+  mulPoly (-3976331196766234624) (mulPoly (priceFactor 0 0 0) (plusPoly [paidD0X0Y0P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X0Y0_ok : Charged codes 0 [((0,0),-3976331196766234624)] chargeD0X0Y0 :=
+  Ticket.pay (deliver (i:=0) (j:=0) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X0Y0P0Q0_ok (Stripe.empty codes (0,0) Bands.Spins.initial))
+    (Rectangle.empty codes (0,0) v0)) (by decide) (by decide)) (-3976331196766234624)
+
+def chargeD0X1Y0 : Series :=
+  mulPoly (-2779018291819611136) (mulPoly (priceFactor 0 1 0) (plusPoly [paidD0X1Y0P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X1Y0_ok : Charged codes 0 [((1,0),-2779018291819611136)] chargeD0X1Y0 :=
+  Ticket.pay (deliver (i:=1) (j:=0) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X1Y0P0Q0_ok (Stripe.empty codes (1,0) Bands.Spins.initial))
+    (Rectangle.empty codes (1,0) v0)) (by decide) (by decide)) (-2779018291819611136)
+
+def chargeD0X1Y1 : Series :=
+  mulPoly (203002259929071872) (mulPoly (priceFactor 0 1 1) (plusPoly [paidD0X1Y1P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X1Y1_ok : Charged codes 0 [((1,1),203002259929071872)] chargeD0X1Y1 :=
+  Ticket.pay (deliver (i:=1) (j:=1) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X1Y1P0Q0_ok (Stripe.empty codes (1,1) Bands.Spins.initial))
+    (Rectangle.empty codes (1,1) v0)) (by decide) (by decide)) (203002259929071872)
+
+def chargeD0X2Y0 : Series :=
+  mulPoly (5279488781250877440) (mulPoly (priceFactor 0 2 0) (plusPoly [paidD0X2Y0P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X2Y0_ok : Charged codes 0 [((2,0),5279488781250877440)] chargeD0X2Y0 :=
+  Ticket.pay (deliver (i:=2) (j:=0) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X2Y0P0Q0_ok (Stripe.empty codes (2,0) Bands.Spins.initial))
+    (Rectangle.empty codes (2,0) v0)) (by decide) (by decide)) (5279488781250877440)
+
+def chargeD0X2Y1 : Series :=
+  mulPoly (9413924225817755648) (mulPoly (priceFactor 0 2 1) (plusPoly [paidD0X2Y1P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X2Y1_ok : Charged codes 0 [((2,1),9413924225817755648)] chargeD0X2Y1 :=
+  Ticket.pay (deliver (i:=2) (j:=1) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X2Y1P0Q0_ok (Stripe.empty codes (2,1) Bands.Spins.initial))
+    (Rectangle.empty codes (2,1) v0)) (by decide) (by decide)) (9413924225817755648)
+
+def chargeD0X2Y2 : Series :=
+  mulPoly (5876208207331240960) (mulPoly (priceFactor 0 2 2) (plusPoly [paidD0X2Y2P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X2Y2_ok : Charged codes 0 [((2,2),5876208207331240960)] chargeD0X2Y2 :=
+  Ticket.pay (deliver (i:=2) (j:=2) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X2Y2P0Q0_ok (Stripe.empty codes (2,2) Bands.Spins.initial))
+    (Rectangle.empty codes (2,2) v0)) (by decide) (by decide)) (5876208207331240960)
+
+def chargeD0X3Y0 : Series :=
+  mulPoly (1584048427379295232) (mulPoly (priceFactor 0 3 0) (plusPoly [paidD0X3Y0P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X3Y0_ok : Charged codes 0 [((3,0),1584048427379295232)] chargeD0X3Y0 :=
+  Ticket.pay (deliver (i:=3) (j:=0) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X3Y0P0Q0_ok (Stripe.empty codes (3,0) Bands.Spins.initial))
+    (Rectangle.empty codes (3,0) v0)) (by decide) (by decide)) (1584048427379295232)
+
+def chargeD0X3Y1 : Series :=
+  mulPoly (297066868554233216) (mulPoly (priceFactor 0 3 1) (plusPoly [paidD0X3Y1P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X3Y1_ok : Charged codes 0 [((3,1),297066868554233216)] chargeD0X3Y1 :=
+  Ticket.pay (deliver (i:=3) (j:=1) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X3Y1P0Q0_ok (Stripe.empty codes (3,1) Bands.Spins.initial))
+    (Rectangle.empty codes (3,1) v0)) (by decide) (by decide)) (297066868554233216)
+
+def chargeD0X3Y2 : Series :=
+  mulPoly (5076737515183667200) (mulPoly (priceFactor 0 3 2) (plusPoly [paidD0X3Y2P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X3Y2_ok : Charged codes 0 [((3,2),5076737515183667200)] chargeD0X3Y2 :=
+  Ticket.pay (deliver (i:=3) (j:=2) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X3Y2P0Q0_ok (Stripe.empty codes (3,2) Bands.Spins.initial))
+    (Rectangle.empty codes (3,2) v0)) (by decide) (by decide)) (5076737515183667200)
+
+def chargeD0X3Y3 : Series :=
+  mulPoly (-190714071838994784) (mulPoly (priceFactor 0 3 3) (plusPoly [paidD0X3Y3P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X3Y3_ok : Charged codes 0 [((3,3),-190714071838994784)] chargeD0X3Y3 :=
+  Ticket.pay (deliver (i:=3) (j:=3) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X3Y3P0Q0_ok (Stripe.empty codes (3,3) Bands.Spins.initial))
+    (Rectangle.empty codes (3,3) v0)) (by decide) (by decide)) (-190714071838994784)
+
+def chargeD0X4Y0 : Series :=
+  mulPoly (-1824941606261427968) (mulPoly (priceFactor 0 4 0) (plusPoly [paidD0X4Y0P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X4Y0_ok : Charged codes 0 [((4,0),-1824941606261427968)] chargeD0X4Y0 :=
+  Ticket.pay (deliver (i:=4) (j:=0) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X4Y0P0Q0_ok (Stripe.empty codes (4,0) Bands.Spins.initial))
+    (Rectangle.empty codes (4,0) v0)) (by decide) (by decide)) (-1824941606261427968)
+
+def chargeD0X4Y1 : Series :=
+  mulPoly (-476869542364195968) (mulPoly (priceFactor 0 4 1) (plusPoly [paidD0X4Y1P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X4Y1_ok : Charged codes 0 [((4,1),-476869542364195968)] chargeD0X4Y1 :=
+  Ticket.pay (deliver (i:=4) (j:=1) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X4Y1P0Q0_ok (Stripe.empty codes (4,1) Bands.Spins.initial))
+    (Rectangle.empty codes (4,1) v0)) (by decide) (by decide)) (-476869542364195968)
+
+def chargeD0X4Y2 : Series :=
+  mulPoly (-897108087554908544) (mulPoly (priceFactor 0 4 2) (plusPoly [paidD0X4Y2P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X4Y2_ok : Charged codes 0 [((4,2),-897108087554908544)] chargeD0X4Y2 :=
+  Ticket.pay (deliver (i:=4) (j:=2) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X4Y2P0Q0_ok (Stripe.empty codes (4,2) Bands.Spins.initial))
+    (Rectangle.empty codes (4,2) v0)) (by decide) (by decide)) (-897108087554908544)
+
+def chargeD0X4Y3 : Series :=
+  mulPoly (-522215163678710400) (mulPoly (priceFactor 0 4 3) (plusPoly [paidD0X4Y3P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X4Y3_ok : Charged codes 0 [((4,3),-522215163678710400)] chargeD0X4Y3 :=
+  Ticket.pay (deliver (i:=4) (j:=3) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X4Y3P0Q0_ok (Stripe.empty codes (4,3) Bands.Spins.initial))
+    (Rectangle.empty codes (4,3) v0)) (by decide) (by decide)) (-522215163678710400)
+
+def chargeD0X4Y4 : Series :=
+  mulPoly (-1316996482325376256) (mulPoly (priceFactor 0 4 4) (plusPoly [paidD0X4Y4P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X4Y4_ok : Charged codes 0 [((4,4),-1316996482325376256)] chargeD0X4Y4 :=
+  Ticket.pay (deliver (i:=4) (j:=4) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X4Y4P0Q0_ok (Stripe.empty codes (4,4) Bands.Spins.initial))
+    (Rectangle.empty codes (4,4) v0)) (by decide) (by decide)) (-1316996482325376256)
+
+def chargeD0X5Y0 : Series :=
+  mulPoly (123949007703748192) (mulPoly (priceFactor 0 5 0) (plusPoly [paidD0X5Y0P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X5Y0_ok : Charged codes 0 [((5,0),123949007703748192)] chargeD0X5Y0 :=
+  Ticket.pay (deliver (i:=5) (j:=0) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X5Y0P0Q0_ok (Stripe.empty codes (5,0) Bands.Spins.initial))
+    (Rectangle.empty codes (5,0) v0)) (by decide) (by decide)) (123949007703748192)
+
+def chargeD0X5Y1 : Series :=
+  mulPoly (-191117978216721472) (mulPoly (priceFactor 0 5 1) (plusPoly [paidD0X5Y1P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X5Y1_ok : Charged codes 0 [((5,1),-191117978216721472)] chargeD0X5Y1 :=
+  Ticket.pay (deliver (i:=5) (j:=1) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X5Y1P0Q0_ok (Stripe.empty codes (5,1) Bands.Spins.initial))
+    (Rectangle.empty codes (5,1) v0)) (by decide) (by decide)) (-191117978216721472)
+
+def chargeD0X5Y2 : Series :=
+  mulPoly (371162706296058560) (mulPoly (priceFactor 0 5 2) (plusPoly [paidD0X5Y2P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X5Y2_ok : Charged codes 0 [((5,2),371162706296058560)] chargeD0X5Y2 :=
+  Ticket.pay (deliver (i:=5) (j:=2) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X5Y2P0Q0_ok (Stripe.empty codes (5,2) Bands.Spins.initial))
+    (Rectangle.empty codes (5,2) v0)) (by decide) (by decide)) (371162706296058560)
+
+def chargeD0X5Y3 : Series :=
+  mulPoly (-652004876279921152) (mulPoly (priceFactor 0 5 3) (plusPoly [paidD0X5Y3P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X5Y3_ok : Charged codes 0 [((5,3),-652004876279921152)] chargeD0X5Y3 :=
+  Ticket.pay (deliver (i:=5) (j:=3) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X5Y3P0Q0_ok (Stripe.empty codes (5,3) Bands.Spins.initial))
+    (Rectangle.empty codes (5,3) v0)) (by decide) (by decide)) (-652004876279921152)
+
+def chargeD0X5Y4 : Series :=
+  mulPoly (-428087281528005248) (mulPoly (priceFactor 0 5 4) (plusPoly [paidD0X5Y4P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X5Y4_ok : Charged codes 0 [((5,4),-428087281528005248)] chargeD0X5Y4 :=
+  Ticket.pay (deliver (i:=5) (j:=4) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X5Y4P0Q0_ok (Stripe.empty codes (5,4) Bands.Spins.initial))
+    (Rectangle.empty codes (5,4) v0)) (by decide) (by decide)) (-428087281528005248)
+
+def chargeD0X5Y5 : Series :=
+  mulPoly (285811635208984064) (mulPoly (priceFactor 0 5 5) (plusPoly [paidD0X5Y5P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X5Y5_ok : Charged codes 0 [((5,5),285811635208984064)] chargeD0X5Y5 :=
+  Ticket.pay (deliver (i:=5) (j:=5) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X5Y5P0Q0_ok (Stripe.empty codes (5,5) Bands.Spins.initial))
+    (Rectangle.empty codes (5,5) v0)) (by decide) (by decide)) (285811635208984064)
+
+def chargeD0X6Y0 : Series :=
+  mulPoly (813707107551251840) (mulPoly (priceFactor 0 6 0) (plusPoly [paidD0X6Y0P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X6Y0_ok : Charged codes 0 [((6,0),813707107551251840)] chargeD0X6Y0 :=
+  Ticket.pay (deliver (i:=6) (j:=0) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X6Y0P0Q0_ok (Stripe.empty codes (6,0) Bands.Spins.initial))
+    (Rectangle.empty codes (6,0) v0)) (by decide) (by decide)) (813707107551251840)
+
+def chargeD0X6Y1 : Series :=
+  mulPoly (1163616318691963392) (mulPoly (priceFactor 0 6 1) (plusPoly [paidD0X6Y1P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X6Y1_ok : Charged codes 0 [((6,1),1163616318691963392)] chargeD0X6Y1 :=
+  Ticket.pay (deliver (i:=6) (j:=1) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X6Y1P0Q0_ok (Stripe.empty codes (6,1) Bands.Spins.initial))
+    (Rectangle.empty codes (6,1) v0)) (by decide) (by decide)) (1163616318691963392)
+
+def chargeD0X6Y2 : Series :=
+  mulPoly (781929307655261824) (mulPoly (priceFactor 0 6 2) (plusPoly [paidD0X6Y2P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X6Y2_ok : Charged codes 0 [((6,2),781929307655261824)] chargeD0X6Y2 :=
+  Ticket.pay (deliver (i:=6) (j:=2) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X6Y2P0Q0_ok (Stripe.empty codes (6,2) Bands.Spins.initial))
+    (Rectangle.empty codes (6,2) v0)) (by decide) (by decide)) (781929307655261824)
+
+def chargeD0X6Y3 : Series :=
+  mulPoly (957951963822195840) (mulPoly (priceFactor 0 6 3) (plusPoly [paidD0X6Y3P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X6Y3_ok : Charged codes 0 [((6,3),957951963822195840)] chargeD0X6Y3 :=
+  Ticket.pay (deliver (i:=6) (j:=3) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X6Y3P0Q0_ok (Stripe.empty codes (6,3) Bands.Spins.initial))
+    (Rectangle.empty codes (6,3) v0)) (by decide) (by decide)) (957951963822195840)
+
+def chargeD0X6Y4 : Series :=
+  mulPoly (625541143079470592) (mulPoly (priceFactor 0 6 4) (plusPoly [paidD0X6Y4P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X6Y4_ok : Charged codes 0 [((6,4),625541143079470592)] chargeD0X6Y4 :=
+  Ticket.pay (deliver (i:=6) (j:=4) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X6Y4P0Q0_ok (Stripe.empty codes (6,4) Bands.Spins.initial))
+    (Rectangle.empty codes (6,4) v0)) (by decide) (by decide)) (625541143079470592)
+
+def chargeD0X6Y5 : Series :=
+  mulPoly (1612549104141610496) (mulPoly (priceFactor 0 6 5) (plusPoly [paidD0X6Y5P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X6Y5_ok : Charged codes 0 [((6,5),1612549104141610496)] chargeD0X6Y5 :=
+  Ticket.pay (deliver (i:=6) (j:=5) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X6Y5P0Q0_ok (Stripe.empty codes (6,5) Bands.Spins.initial))
+    (Rectangle.empty codes (6,5) v0)) (by decide) (by decide)) (1612549104141610496)
+
+def chargeD0X6Y6 : Series :=
+  mulPoly (89800627532174528) (mulPoly (priceFactor 0 6 6) (plusPoly [paidD0X6Y6P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X6Y6_ok : Charged codes 0 [((6,6),89800627532174528)] chargeD0X6Y6 :=
+  Ticket.pay (deliver (i:=6) (j:=6) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X6Y6P0Q0_ok (Stripe.empty codes (6,6) Bands.Spins.initial))
+    (Rectangle.empty codes (6,6) v0)) (by decide) (by decide)) (89800627532174528)
+
+def chargeD0X7Y0 : Series :=
+  mulPoly (954490601566992512) (mulPoly (priceFactor 0 7 0) (plusPoly [paidD0X7Y0P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X7Y0_ok : Charged codes 0 [((7,0),954490601566992512)] chargeD0X7Y0 :=
+  Ticket.pay (deliver (i:=7) (j:=0) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X7Y0P0Q0_ok (Stripe.empty codes (7,0) Bands.Spins.initial))
+    (Rectangle.empty codes (7,0) v0)) (by decide) (by decide)) (954490601566992512)
+
+def chargeD0X7Y1 : Series :=
+  mulPoly (4766880209347744) (mulPoly (priceFactor 0 7 1) (plusPoly [paidD0X7Y1P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X7Y1_ok : Charged codes 0 [((7,1),4766880209347744)] chargeD0X7Y1 :=
+  Ticket.pay (deliver (i:=7) (j:=1) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X7Y1P0Q0_ok (Stripe.empty codes (7,1) Bands.Spins.initial))
+    (Rectangle.empty codes (7,1) v0)) (by decide) (by decide)) (4766880209347744)
+
+def chargeD0X7Y2 : Series :=
+  mulPoly (638781335751037824) (mulPoly (priceFactor 0 7 2) (plusPoly [paidD0X7Y2P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X7Y2_ok : Charged codes 0 [((7,2),638781335751037824)] chargeD0X7Y2 :=
+  Ticket.pay (deliver (i:=7) (j:=2) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X7Y2P0Q0_ok (Stripe.empty codes (7,2) Bands.Spins.initial))
+    (Rectangle.empty codes (7,2) v0)) (by decide) (by decide)) (638781335751037824)
+
+def chargeD0X7Y3 : Series :=
+  mulPoly (-766377804285998464) (mulPoly (priceFactor 0 7 3) (plusPoly [paidD0X7Y3P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X7Y3_ok : Charged codes 0 [((7,3),-766377804285998464)] chargeD0X7Y3 :=
+  Ticket.pay (deliver (i:=7) (j:=3) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X7Y3P0Q0_ok (Stripe.empty codes (7,3) Bands.Spins.initial))
+    (Rectangle.empty codes (7,3) v0)) (by decide) (by decide)) (-766377804285998464)
+
+def chargeD0X7Y4 : Series :=
+  mulPoly (651910532037043712) (mulPoly (priceFactor 0 7 4) (plusPoly [paidD0X7Y4P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X7Y4_ok : Charged codes 0 [((7,4),651910532037043712)] chargeD0X7Y4 :=
+  Ticket.pay (deliver (i:=7) (j:=4) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X7Y4P0Q0_ok (Stripe.empty codes (7,4) Bands.Spins.initial))
+    (Rectangle.empty codes (7,4) v0)) (by decide) (by decide)) (651910532037043712)
+
+def chargeD0X7Y5 : Series :=
+  mulPoly (-345770396681730752) (mulPoly (priceFactor 0 7 5) (plusPoly [paidD0X7Y5P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X7Y5_ok : Charged codes 0 [((7,5),-345770396681730752)] chargeD0X7Y5 :=
+  Ticket.pay (deliver (i:=7) (j:=5) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X7Y5P0Q0_ok (Stripe.empty codes (7,5) Bands.Spins.initial))
+    (Rectangle.empty codes (7,5) v0)) (by decide) (by decide)) (-345770396681730752)
+
+def chargeD0X7Y6 : Series :=
+  mulPoly (-615118126173536256) (mulPoly (priceFactor 0 7 6) (plusPoly [paidD0X7Y6P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X7Y6_ok : Charged codes 0 [((7,6),-615118126173536256)] chargeD0X7Y6 :=
+  Ticket.pay (deliver (i:=7) (j:=6) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X7Y6P0Q0_ok (Stripe.empty codes (7,6) Bands.Spins.initial))
+    (Rectangle.empty codes (7,6) v0)) (by decide) (by decide)) (-615118126173536256)
+
+def chargeD0X7Y7 : Series :=
+  mulPoly (-425869519989086976) (mulPoly (priceFactor 0 7 7) (plusPoly [paidD0X7Y7P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X7Y7_ok : Charged codes 0 [((7,7),-425869519989086976)] chargeD0X7Y7 :=
+  Ticket.pay (deliver (i:=7) (j:=7) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X7Y7P0Q0_ok (Stripe.empty codes (7,7) Bands.Spins.initial))
+    (Rectangle.empty codes (7,7) v0)) (by decide) (by decide)) (-425869519989086976)
+
+def chargeD0X8Y0 : Series :=
+  mulPoly (-461363525698190336) (mulPoly (priceFactor 0 8 0) (plusPoly [paidD0X8Y0P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X8Y0_ok : Charged codes 0 [((8,0),-461363525698190336)] chargeD0X8Y0 :=
+  Ticket.pay (deliver (i:=8) (j:=0) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X8Y0P0Q0_ok (Stripe.empty codes (8,0) Bands.Spins.initial))
+    (Rectangle.empty codes (8,0) v0)) (by decide) (by decide)) (-461363525698190336)
+
+def chargeD0X8Y1 : Series :=
+  mulPoly (-31421428537256296) (mulPoly (priceFactor 0 8 1) (plusPoly [paidD0X8Y1P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X8Y1_ok : Charged codes 0 [((8,1),-31421428537256296)] chargeD0X8Y1 :=
+  Ticket.pay (deliver (i:=8) (j:=1) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X8Y1P0Q0_ok (Stripe.empty codes (8,1) Bands.Spins.initial))
+    (Rectangle.empty codes (8,1) v0)) (by decide) (by decide)) (-31421428537256296)
+
+def chargeD0X8Y2 : Series :=
+  mulPoly (-866250225808508032) (mulPoly (priceFactor 0 8 2) (plusPoly [paidD0X8Y2P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X8Y2_ok : Charged codes 0 [((8,2),-866250225808508032)] chargeD0X8Y2 :=
+  Ticket.pay (deliver (i:=8) (j:=2) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X8Y2P0Q0_ok (Stripe.empty codes (8,2) Bands.Spins.initial))
+    (Rectangle.empty codes (8,2) v0)) (by decide) (by decide)) (-866250225808508032)
+
+def chargeD0X8Y3 : Series :=
+  mulPoly (-717095094183788032) (mulPoly (priceFactor 0 8 3) (plusPoly [paidD0X8Y3P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X8Y3_ok : Charged codes 0 [((8,3),-717095094183788032)] chargeD0X8Y3 :=
+  Ticket.pay (deliver (i:=8) (j:=3) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X8Y3P0Q0_ok (Stripe.empty codes (8,3) Bands.Spins.initial))
+    (Rectangle.empty codes (8,3) v0)) (by decide) (by decide)) (-717095094183788032)
+
+def chargeD0X8Y4 : Series :=
+  mulPoly (-81272648639113808) (mulPoly (priceFactor 0 8 4) (plusPoly [paidD0X8Y4P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X8Y4_ok : Charged codes 0 [((8,4),-81272648639113808)] chargeD0X8Y4 :=
+  Ticket.pay (deliver (i:=8) (j:=4) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X8Y4P0Q0_ok (Stripe.empty codes (8,4) Bands.Spins.initial))
+    (Rectangle.empty codes (8,4) v0)) (by decide) (by decide)) (-81272648639113808)
+
+def chargeD0X8Y5 : Series :=
+  mulPoly (-311834602508331712) (mulPoly (priceFactor 0 8 5) (plusPoly [paidD0X8Y5P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X8Y5_ok : Charged codes 0 [((8,5),-311834602508331712)] chargeD0X8Y5 :=
+  Ticket.pay (deliver (i:=8) (j:=5) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X8Y5P0Q0_ok (Stripe.empty codes (8,5) Bands.Spins.initial))
+    (Rectangle.empty codes (8,5) v0)) (by decide) (by decide)) (-311834602508331712)
+
+def chargeD0X8Y6 : Series :=
+  mulPoly (-802059980806433280) (mulPoly (priceFactor 0 8 6) (plusPoly [paidD0X8Y6P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X8Y6_ok : Charged codes 0 [((8,6),-802059980806433280)] chargeD0X8Y6 :=
+  Ticket.pay (deliver (i:=8) (j:=6) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X8Y6P0Q0_ok (Stripe.empty codes (8,6) Bands.Spins.initial))
+    (Rectangle.empty codes (8,6) v0)) (by decide) (by decide)) (-802059980806433280)
+
+def chargeD0X8Y7 : Series :=
+  mulPoly (282063618014459040) (mulPoly (priceFactor 0 8 7) (plusPoly [paidD0X8Y7P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X8Y7_ok : Charged codes 0 [((8,7),282063618014459040)] chargeD0X8Y7 :=
+  Ticket.pay (deliver (i:=8) (j:=7) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X8Y7P0Q0_ok (Stripe.empty codes (8,7) Bands.Spins.initial))
+    (Rectangle.empty codes (8,7) v0)) (by decide) (by decide)) (282063618014459040)
+
+def chargeD0X8Y8 : Series :=
+  mulPoly (213599879501475968) (mulPoly (priceFactor 0 8 8) (plusPoly [paidD0X8Y8P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X8Y8_ok : Charged codes 0 [((8,8),213599879501475968)] chargeD0X8Y8 :=
+  Ticket.pay (deliver (i:=8) (j:=8) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X8Y8P0Q0_ok (Stripe.empty codes (8,8) Bands.Spins.initial))
+    (Rectangle.empty codes (8,8) v0)) (by decide) (by decide)) (213599879501475968)
+
+def chargeD0X9Y0 : Series :=
+  mulPoly (-296346041718139840) (mulPoly (priceFactor 0 9 0) (plusPoly [paidD0X9Y0P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X9Y0_ok : Charged codes 0 [((9,0),-296346041718139840)] chargeD0X9Y0 :=
+  Ticket.pay (deliver (i:=9) (j:=0) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X9Y0P0Q0_ok (Stripe.empty codes (9,0) Bands.Spins.initial))
+    (Rectangle.empty codes (9,0) v0)) (by decide) (by decide)) (-296346041718139840)
+
+def chargeD0X9Y1 : Series :=
+  mulPoly (-512042349942455168) (mulPoly (priceFactor 0 9 1) (plusPoly [paidD0X9Y1P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X9Y1_ok : Charged codes 0 [((9,1),-512042349942455168)] chargeD0X9Y1 :=
+  Ticket.pay (deliver (i:=9) (j:=1) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X9Y1P0Q0_ok (Stripe.empty codes (9,1) Bands.Spins.initial))
+    (Rectangle.empty codes (9,1) v0)) (by decide) (by decide)) (-512042349942455168)
+
+def chargeD0X9Y2 : Series :=
+  mulPoly (-898584810214995712) (mulPoly (priceFactor 0 9 2) (plusPoly [paidD0X9Y2P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X9Y2_ok : Charged codes 0 [((9,2),-898584810214995712)] chargeD0X9Y2 :=
+  Ticket.pay (deliver (i:=9) (j:=2) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X9Y2P0Q0_ok (Stripe.empty codes (9,2) Bands.Spins.initial))
+    (Rectangle.empty codes (9,2) v0)) (by decide) (by decide)) (-898584810214995712)
+
+def chargeD0X9Y3 : Series :=
+  mulPoly (-778934205159557760) (mulPoly (priceFactor 0 9 3) (plusPoly [paidD0X9Y3P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X9Y3_ok : Charged codes 0 [((9,3),-778934205159557760)] chargeD0X9Y3 :=
+  Ticket.pay (deliver (i:=9) (j:=3) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X9Y3P0Q0_ok (Stripe.empty codes (9,3) Bands.Spins.initial))
+    (Rectangle.empty codes (9,3) v0)) (by decide) (by decide)) (-778934205159557760)
+
+def chargeD0X9Y4 : Series :=
+  mulPoly (459694627500700800) (mulPoly (priceFactor 0 9 4) (plusPoly [paidD0X9Y4P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X9Y4_ok : Charged codes 0 [((9,4),459694627500700800)] chargeD0X9Y4 :=
+  Ticket.pay (deliver (i:=9) (j:=4) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X9Y4P0Q0_ok (Stripe.empty codes (9,4) Bands.Spins.initial))
+    (Rectangle.empty codes (9,4) v0)) (by decide) (by decide)) (459694627500700800)
+
+def chargeD0X9Y5 : Series :=
+  mulPoly (-544677350820164672) (mulPoly (priceFactor 0 9 5) (plusPoly [paidD0X9Y5P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X9Y5_ok : Charged codes 0 [((9,5),-544677350820164672)] chargeD0X9Y5 :=
+  Ticket.pay (deliver (i:=9) (j:=5) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X9Y5P0Q0_ok (Stripe.empty codes (9,5) Bands.Spins.initial))
+    (Rectangle.empty codes (9,5) v0)) (by decide) (by decide)) (-544677350820164672)
+
+def chargeD0X9Y6 : Series :=
+  mulPoly (58923697991954832) (mulPoly (priceFactor 0 9 6) (plusPoly [paidD0X9Y6P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X9Y6_ok : Charged codes 0 [((9,6),58923697991954832)] chargeD0X9Y6 :=
+  Ticket.pay (deliver (i:=9) (j:=6) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X9Y6P0Q0_ok (Stripe.empty codes (9,6) Bands.Spins.initial))
+    (Rectangle.empty codes (9,6) v0)) (by decide) (by decide)) (58923697991954832)
+
+def chargeD0X9Y7 : Series :=
+  mulPoly (600060170999408256) (mulPoly (priceFactor 0 9 7) (plusPoly [paidD0X9Y7P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X9Y7_ok : Charged codes 0 [((9,7),600060170999408256)] chargeD0X9Y7 :=
+  Ticket.pay (deliver (i:=9) (j:=7) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X9Y7P0Q0_ok (Stripe.empty codes (9,7) Bands.Spins.initial))
+    (Rectangle.empty codes (9,7) v0)) (by decide) (by decide)) (600060170999408256)
+
+def chargeD0X9Y8 : Series :=
+  mulPoly (490930499885936640) (mulPoly (priceFactor 0 9 8) (plusPoly [paidD0X9Y8P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X9Y8_ok : Charged codes 0 [((9,8),490930499885936640)] chargeD0X9Y8 :=
+  Ticket.pay (deliver (i:=9) (j:=8) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X9Y8P0Q0_ok (Stripe.empty codes (9,8) Bands.Spins.initial))
+    (Rectangle.empty codes (9,8) v0)) (by decide) (by decide)) (490930499885936640)
+
+def chargeD0X9Y9 : Series :=
+  mulPoly (-162831555007821088) (mulPoly (priceFactor 0 9 9) (plusPoly [paidD0X9Y9P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X9Y9_ok : Charged codes 0 [((9,9),-162831555007821088)] chargeD0X9Y9 :=
+  Ticket.pay (deliver (i:=9) (j:=9) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X9Y9P0Q0_ok (Stripe.empty codes (9,9) Bands.Spins.initial))
+    (Rectangle.empty codes (9,9) v0)) (by decide) (by decide)) (-162831555007821088)
+
+def chargeD0X10Y0 : Series :=
+  mulPoly (21279214428099816) (mulPoly (priceFactor 0 10 0) (plusPoly [paidD0X10Y0P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X10Y0_ok : Charged codes 0 [((10,0),21279214428099816)] chargeD0X10Y0 :=
+  Ticket.pay (deliver (i:=10) (j:=0) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X10Y0P0Q0_ok (Stripe.empty codes (10,0) Bands.Spins.initial))
+    (Rectangle.empty codes (10,0) v0)) (by decide) (by decide)) (21279214428099816)
+
+def chargeD0X10Y1 : Series :=
+  mulPoly (526093733528189440) (mulPoly (priceFactor 0 10 1) (plusPoly [paidD0X10Y1P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X10Y1_ok : Charged codes 0 [((10,1),526093733528189440)] chargeD0X10Y1 :=
+  Ticket.pay (deliver (i:=10) (j:=1) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X10Y1P0Q0_ok (Stripe.empty codes (10,1) Bands.Spins.initial))
+    (Rectangle.empty codes (10,1) v0)) (by decide) (by decide)) (526093733528189440)
+
+def chargeD0X10Y2 : Series :=
+  mulPoly (-548600241734877952) (mulPoly (priceFactor 0 10 2) (plusPoly [paidD0X10Y2P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X10Y2_ok : Charged codes 0 [((10,2),-548600241734877952)] chargeD0X10Y2 :=
+  Ticket.pay (deliver (i:=10) (j:=2) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X10Y2P0Q0_ok (Stripe.empty codes (10,2) Bands.Spins.initial))
+    (Rectangle.empty codes (10,2) v0)) (by decide) (by decide)) (-548600241734877952)
+
+def chargeD0X10Y3 : Series :=
+  mulPoly (254363226693924832) (mulPoly (priceFactor 0 10 3) (plusPoly [paidD0X10Y3P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X10Y3_ok : Charged codes 0 [((10,3),254363226693924832)] chargeD0X10Y3 :=
+  Ticket.pay (deliver (i:=10) (j:=3) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X10Y3P0Q0_ok (Stripe.empty codes (10,3) Bands.Spins.initial))
+    (Rectangle.empty codes (10,3) v0)) (by decide) (by decide)) (254363226693924832)
+
+def chargeD0X10Y4 : Series :=
+  mulPoly (247522082865464064) (mulPoly (priceFactor 0 10 4) (plusPoly [paidD0X10Y4P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X10Y4_ok : Charged codes 0 [((10,4),247522082865464064)] chargeD0X10Y4 :=
+  Ticket.pay (deliver (i:=10) (j:=4) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X10Y4P0Q0_ok (Stripe.empty codes (10,4) Bands.Spins.initial))
+    (Rectangle.empty codes (10,4) v0)) (by decide) (by decide)) (247522082865464064)
+
+def chargeD0X10Y5 : Series :=
+  mulPoly (-126899367866617920) (mulPoly (priceFactor 0 10 5) (plusPoly [paidD0X10Y5P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X10Y5_ok : Charged codes 0 [((10,5),-126899367866617920)] chargeD0X10Y5 :=
+  Ticket.pay (deliver (i:=10) (j:=5) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X10Y5P0Q0_ok (Stripe.empty codes (10,5) Bands.Spins.initial))
+    (Rectangle.empty codes (10,5) v0)) (by decide) (by decide)) (-126899367866617920)
+
+def chargeD0X10Y6 : Series :=
+  mulPoly (30269600532733164) (mulPoly (priceFactor 0 10 6) (plusPoly [paidD0X10Y6P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X10Y6_ok : Charged codes 0 [((10,6),30269600532733164)] chargeD0X10Y6 :=
+  Ticket.pay (deliver (i:=10) (j:=6) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X10Y6P0Q0_ok (Stripe.empty codes (10,6) Bands.Spins.initial))
+    (Rectangle.empty codes (10,6) v0)) (by decide) (by decide)) (30269600532733164)
+
+def chargeD0X10Y7 : Series :=
+  mulPoly (301529348437000960) (mulPoly (priceFactor 0 10 7) (plusPoly [paidD0X10Y7P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X10Y7_ok : Charged codes 0 [((10,7),301529348437000960)] chargeD0X10Y7 :=
+  Ticket.pay (deliver (i:=10) (j:=7) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X10Y7P0Q0_ok (Stripe.empty codes (10,7) Bands.Spins.initial))
+    (Rectangle.empty codes (10,7) v0)) (by decide) (by decide)) (301529348437000960)
+
+def chargeD0X10Y8 : Series :=
+  mulPoly (-210364395825001504) (mulPoly (priceFactor 0 10 8) (plusPoly [paidD0X10Y8P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X10Y8_ok : Charged codes 0 [((10,8),-210364395825001504)] chargeD0X10Y8 :=
+  Ticket.pay (deliver (i:=10) (j:=8) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X10Y8P0Q0_ok (Stripe.empty codes (10,8) Bands.Spins.initial))
+    (Rectangle.empty codes (10,8) v0)) (by decide) (by decide)) (-210364395825001504)
+
+def chargeD0X11Y0 : Series :=
+  mulPoly (160544825262192128) (mulPoly (priceFactor 0 11 0) (plusPoly [paidD0X11Y0P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X11Y0_ok : Charged codes 0 [((11,0),160544825262192128)] chargeD0X11Y0 :=
+  Ticket.pay (deliver (i:=11) (j:=0) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X11Y0P0Q0_ok (Stripe.empty codes (11,0) Bands.Spins.initial))
+    (Rectangle.empty codes (11,0) v0)) (by decide) (by decide)) (160544825262192128)
+
+def chargeD0X11Y1 : Series :=
+  mulPoly (-17472866910652916) (mulPoly (priceFactor 0 11 1) (plusPoly [paidD0X11Y1P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X11Y1_ok : Charged codes 0 [((11,1),-17472866910652916)] chargeD0X11Y1 :=
+  Ticket.pay (deliver (i:=11) (j:=1) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X11Y1P0Q0_ok (Stripe.empty codes (11,1) Bands.Spins.initial))
+    (Rectangle.empty codes (11,1) v0)) (by decide) (by decide)) (-17472866910652916)
+
+def chargeD0X11Y2 : Series :=
+  mulPoly (32560292239052452) (mulPoly (priceFactor 0 11 2) (plusPoly [paidD0X11Y2P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X11Y2_ok : Charged codes 0 [((11,2),32560292239052452)] chargeD0X11Y2 :=
+  Ticket.pay (deliver (i:=11) (j:=2) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X11Y2P0Q0_ok (Stripe.empty codes (11,2) Bands.Spins.initial))
+    (Rectangle.empty codes (11,2) v0)) (by decide) (by decide)) (32560292239052452)
+
+def chargeD0X11Y3 : Series :=
+  mulPoly (200958361591073504) (mulPoly (priceFactor 0 11 3) (plusPoly [paidD0X11Y3P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X11Y3_ok : Charged codes 0 [((11,3),200958361591073504)] chargeD0X11Y3 :=
+  Ticket.pay (deliver (i:=11) (j:=3) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X11Y3P0Q0_ok (Stripe.empty codes (11,3) Bands.Spins.initial))
+    (Rectangle.empty codes (11,3) v0)) (by decide) (by decide)) (200958361591073504)
+
+def chargeD0X11Y4 : Series :=
+  mulPoly (716312638305767424) (mulPoly (priceFactor 0 11 4) (plusPoly [paidD0X11Y4P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X11Y4_ok : Charged codes 0 [((11,4),716312638305767424)] chargeD0X11Y4 :=
+  Ticket.pay (deliver (i:=11) (j:=4) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X11Y4P0Q0_ok (Stripe.empty codes (11,4) Bands.Spins.initial))
+    (Rectangle.empty codes (11,4) v0)) (by decide) (by decide)) (716312638305767424)
+
+def chargeD0X11Y5 : Series :=
+  mulPoly (-194925722720292320) (mulPoly (priceFactor 0 11 5) (plusPoly [paidD0X11Y5P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X11Y5_ok : Charged codes 0 [((11,5),-194925722720292320)] chargeD0X11Y5 :=
+  Ticket.pay (deliver (i:=11) (j:=5) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X11Y5P0Q0_ok (Stripe.empty codes (11,5) Bands.Spins.initial))
+    (Rectangle.empty codes (11,5) v0)) (by decide) (by decide)) (-194925722720292320)
+
+def chargeD0X11Y6 : Series :=
+  mulPoly (-61856478020137296) (mulPoly (priceFactor 0 11 6) (plusPoly [paidD0X11Y6P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X11Y6_ok : Charged codes 0 [((11,6),-61856478020137296)] chargeD0X11Y6 :=
+  Ticket.pay (deliver (i:=11) (j:=6) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X11Y6P0Q0_ok (Stripe.empty codes (11,6) Bands.Spins.initial))
+    (Rectangle.empty codes (11,6) v0)) (by decide) (by decide)) (-61856478020137296)
+
+def chargeD0X11Y7 : Series :=
+  mulPoly (-307187491324639872) (mulPoly (priceFactor 0 11 7) (plusPoly [paidD0X11Y7P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X11Y7_ok : Charged codes 0 [((11,7),-307187491324639872)] chargeD0X11Y7 :=
+  Ticket.pay (deliver (i:=11) (j:=7) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X11Y7P0Q0_ok (Stripe.empty codes (11,7) Bands.Spins.initial))
+    (Rectangle.empty codes (11,7) v0)) (by decide) (by decide)) (-307187491324639872)
+
+def chargeD0X12Y0 : Series :=
+  mulPoly (13523096332484014) (mulPoly (priceFactor 0 12 0) (plusPoly [paidD0X12Y0P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X12Y0_ok : Charged codes 0 [((12,0),13523096332484014)] chargeD0X12Y0 :=
+  Ticket.pay (deliver (i:=12) (j:=0) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X12Y0P0Q0_ok (Stripe.empty codes (12,0) Bands.Spins.initial))
+    (Rectangle.empty codes (12,0) v0)) (by decide) (by decide)) (13523096332484014)
+
+def chargeD0X12Y1 : Series :=
+  mulPoly (277158504382454176) (mulPoly (priceFactor 0 12 1) (plusPoly [paidD0X12Y1P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X12Y1_ok : Charged codes 0 [((12,1),277158504382454176)] chargeD0X12Y1 :=
+  Ticket.pay (deliver (i:=12) (j:=1) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X12Y1P0Q0_ok (Stripe.empty codes (12,1) Bands.Spins.initial))
+    (Rectangle.empty codes (12,1) v0)) (by decide) (by decide)) (277158504382454176)
+
+def chargeD0X12Y2 : Series :=
+  mulPoly (-153060522084625920) (mulPoly (priceFactor 0 12 2) (plusPoly [paidD0X12Y2P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X12Y2_ok : Charged codes 0 [((12,2),-153060522084625920)] chargeD0X12Y2 :=
+  Ticket.pay (deliver (i:=12) (j:=2) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X12Y2P0Q0_ok (Stripe.empty codes (12,2) Bands.Spins.initial))
+    (Rectangle.empty codes (12,2) v0)) (by decide) (by decide)) (-153060522084625920)
+
+def chargeD0X12Y3 : Series :=
+  mulPoly (273150644307902880) (mulPoly (priceFactor 0 12 3) (plusPoly [paidD0X12Y3P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X12Y3_ok : Charged codes 0 [((12,3),273150644307902880)] chargeD0X12Y3 :=
+  Ticket.pay (deliver (i:=12) (j:=3) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X12Y3P0Q0_ok (Stripe.empty codes (12,3) Bands.Spins.initial))
+    (Rectangle.empty codes (12,3) v0)) (by decide) (by decide)) (273150644307902880)
+
+def chargeD0X12Y4 : Series :=
+  mulPoly (28173102927558032) (mulPoly (priceFactor 0 12 4) (plusPoly [paidD0X12Y4P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X12Y4_ok : Charged codes 0 [((12,4),28173102927558032)] chargeD0X12Y4 :=
+  Ticket.pay (deliver (i:=12) (j:=4) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X12Y4P0Q0_ok (Stripe.empty codes (12,4) Bands.Spins.initial))
+    (Rectangle.empty codes (12,4) v0)) (by decide) (by decide)) (28173102927558032)
+
+def chargeD0X12Y5 : Series :=
+  mulPoly (-231560343242077728) (mulPoly (priceFactor 0 12 5) (plusPoly [paidD0X12Y5P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X12Y5_ok : Charged codes 0 [((12,5),-231560343242077728)] chargeD0X12Y5 :=
+  Ticket.pay (deliver (i:=12) (j:=5) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X12Y5P0Q0_ok (Stripe.empty codes (12,5) Bands.Spins.initial))
+    (Rectangle.empty codes (12,5) v0)) (by decide) (by decide)) (-231560343242077728)
+
+def chargeD0X12Y6 : Series :=
+  mulPoly (-439348090774302912) (mulPoly (priceFactor 0 12 6) (plusPoly [paidD0X12Y6P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X12Y6_ok : Charged codes 0 [((12,6),-439348090774302912)] chargeD0X12Y6 :=
+  Ticket.pay (deliver (i:=12) (j:=6) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X12Y6P0Q0_ok (Stripe.empty codes (12,6) Bands.Spins.initial))
+    (Rectangle.empty codes (12,6) v0)) (by decide) (by decide)) (-439348090774302912)
+
+def chargeD0X13Y0 : Series :=
+  mulPoly (117258929581515232) (mulPoly (priceFactor 0 13 0) (plusPoly [paidD0X13Y0P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X13Y0_ok : Charged codes 0 [((13,0),117258929581515232)] chargeD0X13Y0 :=
+  Ticket.pay (deliver (i:=13) (j:=0) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X13Y0P0Q0_ok (Stripe.empty codes (13,0) Bands.Spins.initial))
+    (Rectangle.empty codes (13,0) v0)) (by decide) (by decide)) (117258929581515232)
+
+def chargeD0X13Y1 : Series :=
+  mulPoly (-48178747800840528) (mulPoly (priceFactor 0 13 1) (plusPoly [paidD0X13Y1P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X13Y1_ok : Charged codes 0 [((13,1),-48178747800840528)] chargeD0X13Y1 :=
+  Ticket.pay (deliver (i:=13) (j:=1) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X13Y1P0Q0_ok (Stripe.empty codes (13,1) Bands.Spins.initial))
+    (Rectangle.empty codes (13,1) v0)) (by decide) (by decide)) (-48178747800840528)
+
+def chargeD0X13Y2 : Series :=
+  mulPoly (319051848868423296) (mulPoly (priceFactor 0 13 2) (plusPoly [paidD0X13Y2P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X13Y2_ok : Charged codes 0 [((13,2),319051848868423296)] chargeD0X13Y2 :=
+  Ticket.pay (deliver (i:=13) (j:=2) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X13Y2P0Q0_ok (Stripe.empty codes (13,2) Bands.Spins.initial))
+    (Rectangle.empty codes (13,2) v0)) (by decide) (by decide)) (319051848868423296)
+
+def chargeD0X13Y3 : Series :=
+  mulPoly (424483070269455) (mulPoly (priceFactor 0 13 3) (plusPoly [paidD0X13Y3P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X13Y3_ok : Charged codes 0 [((13,3),424483070269455)] chargeD0X13Y3 :=
+  Ticket.pay (deliver (i:=13) (j:=3) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X13Y3P0Q0_ok (Stripe.empty codes (13,3) Bands.Spins.initial))
+    (Rectangle.empty codes (13,3) v0)) (by decide) (by decide)) (424483070269455)
+
+def chargeD0X13Y4 : Series :=
+  mulPoly (4159415361435335) (mulPoly (priceFactor 0 13 4) (plusPoly [paidD0X13Y4P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X13Y4_ok : Charged codes 0 [((13,4),4159415361435335)] chargeD0X13Y4 :=
+  Ticket.pay (deliver (i:=13) (j:=4) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X13Y4P0Q0_ok (Stripe.empty codes (13,4) Bands.Spins.initial))
+    (Rectangle.empty codes (13,4) v0)) (by decide) (by decide)) (4159415361435335)
+
+def chargeD0X13Y5 : Series :=
+  mulPoly (-316510081111474624) (mulPoly (priceFactor 0 13 5) (plusPoly [paidD0X13Y5P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X13Y5_ok : Charged codes 0 [((13,5),-316510081111474624)] chargeD0X13Y5 :=
+  Ticket.pay (deliver (i:=13) (j:=5) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X13Y5P0Q0_ok (Stripe.empty codes (13,5) Bands.Spins.initial))
+    (Rectangle.empty codes (13,5) v0)) (by decide) (by decide)) (-316510081111474624)
+
+def chargeD0X14Y0 : Series :=
+  mulPoly (55358557403956080) (mulPoly (priceFactor 0 14 0) (plusPoly [paidD0X14Y0P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X14Y0_ok : Charged codes 0 [((14,0),55358557403956080)] chargeD0X14Y0 :=
+  Ticket.pay (deliver (i:=14) (j:=0) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X14Y0P0Q0_ok (Stripe.empty codes (14,0) Bands.Spins.initial))
+    (Rectangle.empty codes (14,0) v0)) (by decide) (by decide)) (55358557403956080)
+
+def chargeD0X14Y1 : Series :=
+  mulPoly (147116328002360320) (mulPoly (priceFactor 0 14 1) (plusPoly [paidD0X14Y1P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X14Y1_ok : Charged codes 0 [((14,1),147116328002360320)] chargeD0X14Y1 :=
+  Ticket.pay (deliver (i:=14) (j:=1) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X14Y1P0Q0_ok (Stripe.empty codes (14,1) Bands.Spins.initial))
+    (Rectangle.empty codes (14,1) v0)) (by decide) (by decide)) (147116328002360320)
+
+def chargeD0X14Y2 : Series :=
+  mulPoly (73876495833394160) (mulPoly (priceFactor 0 14 2) (plusPoly [paidD0X14Y2P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X14Y2_ok : Charged codes 0 [((14,2),73876495833394160)] chargeD0X14Y2 :=
+  Ticket.pay (deliver (i:=14) (j:=2) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X14Y2P0Q0_ok (Stripe.empty codes (14,2) Bands.Spins.initial))
+    (Rectangle.empty codes (14,2) v0)) (by decide) (by decide)) (73876495833394160)
+
+def chargeD0X14Y3 : Series :=
+  mulPoly (75635047136178496) (mulPoly (priceFactor 0 14 3) (plusPoly [paidD0X14Y3P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X14Y3_ok : Charged codes 0 [((14,3),75635047136178496)] chargeD0X14Y3 :=
+  Ticket.pay (deliver (i:=14) (j:=3) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X14Y3P0Q0_ok (Stripe.empty codes (14,3) Bands.Spins.initial))
+    (Rectangle.empty codes (14,3) v0)) (by decide) (by decide)) (75635047136178496)
+
+def chargeD0X14Y4 : Series :=
+  mulPoly (-229781881519971648) (mulPoly (priceFactor 0 14 4) (plusPoly [paidD0X14Y4P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X14Y4_ok : Charged codes 0 [((14,4),-229781881519971648)] chargeD0X14Y4 :=
+  Ticket.pay (deliver (i:=14) (j:=4) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X14Y4P0Q0_ok (Stripe.empty codes (14,4) Bands.Spins.initial))
+    (Rectangle.empty codes (14,4) v0)) (by decide) (by decide)) (-229781881519971648)
+
+def chargeD0X15Y0 : Series :=
+  mulPoly (281291331910064192) (mulPoly (priceFactor 0 15 0) (plusPoly [paidD0X15Y0P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X15Y0_ok : Charged codes 0 [((15,0),281291331910064192)] chargeD0X15Y0 :=
+  Ticket.pay (deliver (i:=15) (j:=0) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X15Y0P0Q0_ok (Stripe.empty codes (15,0) Bands.Spins.initial))
+    (Rectangle.empty codes (15,0) v0)) (by decide) (by decide)) (281291331910064192)
+
+def chargeD0X15Y1 : Series :=
+  mulPoly (128163816071062832) (mulPoly (priceFactor 0 15 1) (plusPoly [paidD0X15Y1P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X15Y1_ok : Charged codes 0 [((15,1),128163816071062832)] chargeD0X15Y1 :=
+  Ticket.pay (deliver (i:=15) (j:=1) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X15Y1P0Q0_ok (Stripe.empty codes (15,1) Bands.Spins.initial))
+    (Rectangle.empty codes (15,1) v0)) (by decide) (by decide)) (128163816071062832)
+
+def chargeD0X15Y2 : Series :=
+  mulPoly (129165789307132480) (mulPoly (priceFactor 0 15 2) (plusPoly [paidD0X15Y2P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X15Y2_ok : Charged codes 0 [((15,2),129165789307132480)] chargeD0X15Y2 :=
+  Ticket.pay (deliver (i:=15) (j:=2) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X15Y2P0Q0_ok (Stripe.empty codes (15,2) Bands.Spins.initial))
+    (Rectangle.empty codes (15,2) v0)) (by decide) (by decide)) (129165789307132480)
+
+def chargeD0X15Y3 : Series :=
+  mulPoly (-138841661733079984) (mulPoly (priceFactor 0 15 3) (plusPoly [paidD0X15Y3P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X15Y3_ok : Charged codes 0 [((15,3),-138841661733079984)] chargeD0X15Y3 :=
+  Ticket.pay (deliver (i:=15) (j:=3) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X15Y3P0Q0_ok (Stripe.empty codes (15,3) Bands.Spins.initial))
+    (Rectangle.empty codes (15,3) v0)) (by decide) (by decide)) (-138841661733079984)
+
+def chargeD0X16Y0 : Series :=
+  mulPoly (62759095520941312) (mulPoly (priceFactor 0 16 0) (plusPoly [paidD0X16Y0P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X16Y0_ok : Charged codes 0 [((16,0),62759095520941312)] chargeD0X16Y0 :=
+  Ticket.pay (deliver (i:=16) (j:=0) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X16Y0P0Q0_ok (Stripe.empty codes (16,0) Bands.Spins.initial))
+    (Rectangle.empty codes (16,0) v0)) (by decide) (by decide)) (62759095520941312)
+
+def chargeD0X16Y1 : Series :=
+  mulPoly (6143422174694496) (mulPoly (priceFactor 0 16 1) (plusPoly [paidD0X16Y1P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X16Y1_ok : Charged codes 0 [((16,1),6143422174694496)] chargeD0X16Y1 :=
+  Ticket.pay (deliver (i:=16) (j:=1) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X16Y1P0Q0_ok (Stripe.empty codes (16,1) Bands.Spins.initial))
+    (Rectangle.empty codes (16,1) v0)) (by decide) (by decide)) (6143422174694496)
+
+def chargeD0X16Y2 : Series :=
+  mulPoly (-58099334458452904) (mulPoly (priceFactor 0 16 2) (plusPoly [paidD0X16Y2P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X16Y2_ok : Charged codes 0 [((16,2),-58099334458452904)] chargeD0X16Y2 :=
+  Ticket.pay (deliver (i:=16) (j:=2) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X16Y2P0Q0_ok (Stripe.empty codes (16,2) Bands.Spins.initial))
+    (Rectangle.empty codes (16,2) v0)) (by decide) (by decide)) (-58099334458452904)
+
+def chargeD0X17Y0 : Series :=
+  mulPoly (98531207776851024) (mulPoly (priceFactor 0 17 0) (plusPoly [paidD0X17Y0P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X17Y0_ok : Charged codes 0 [((17,0),98531207776851024)] chargeD0X17Y0 :=
+  Ticket.pay (deliver (i:=17) (j:=0) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X17Y0P0Q0_ok (Stripe.empty codes (17,0) Bands.Spins.initial))
+    (Rectangle.empty codes (17,0) v0)) (by decide) (by decide)) (98531207776851024)
+
+def chargeD0X17Y1 : Series :=
+  mulPoly (-91403451651625904) (mulPoly (priceFactor 0 17 1) (plusPoly [paidD0X17Y1P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X17Y1_ok : Charged codes 0 [((17,1),-91403451651625904)] chargeD0X17Y1 :=
+  Ticket.pay (deliver (i:=17) (j:=1) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X17Y1P0Q0_ok (Stripe.empty codes (17,1) Bands.Spins.initial))
+    (Rectangle.empty codes (17,1) v0)) (by decide) (by decide)) (-91403451651625904)
+
+def chargeD0X18Y0 : Series :=
+  mulPoly (-2496327981285) (mulPoly (priceFactor 0 18 0) (plusPoly [paidD0X18Y0P0Q0] (Dots.blank :: [])))
+
+theorem chargeD0X18Y0_ok : Charged codes 0 [((18,0),-2496327981285)] chargeD0X18Y0 :=
+  Ticket.pay (deliver (i:=18) (j:=0) v0_ok v0_ok (Rectangle.cons
+    (Stripe.cons paidD0X18Y0P0Q0_ok (Stripe.empty codes (18,0) Bands.Spins.initial))
+    (Rectangle.empty codes (18,0) v0)) (by decide) (by decide)) (-2496327981285)
+
+def summary0 := (plusPoly (plusPoly (plusPoly (plusPoly (plusPoly (plusPoly chargeD0X0Y0 (plusPoly chargeD0X1Y0 chargeD0X1Y1)) (plusPoly chargeD0X2Y0 (plusPoly chargeD0X2Y1 chargeD0X2Y2))) (plusPoly (plusPoly chargeD0X3Y0 (plusPoly chargeD0X3Y1 chargeD0X3Y2)) (plusPoly chargeD0X3Y3 (plusPoly chargeD0X4Y0 chargeD0X4Y1)))) (plusPoly (plusPoly (plusPoly chargeD0X4Y2 (plusPoly chargeD0X4Y3 chargeD0X4Y4)) (plusPoly chargeD0X5Y0 (plusPoly chargeD0X5Y1 chargeD0X5Y2))) (plusPoly (plusPoly chargeD0X5Y3 (plusPoly chargeD0X5Y4 chargeD0X5Y5)) (plusPoly (plusPoly chargeD0X6Y0 chargeD0X6Y1) (plusPoly chargeD0X6Y2 chargeD0X6Y3))))) (plusPoly (plusPoly (plusPoly (plusPoly chargeD0X6Y4 (plusPoly chargeD0X6Y5 chargeD0X6Y6)) (plusPoly chargeD0X7Y0 (plusPoly chargeD0X7Y1 chargeD0X7Y2))) (plusPoly (plusPoly chargeD0X7Y3 (plusPoly chargeD0X7Y4 chargeD0X7Y5)) (plusPoly chargeD0X7Y6 (plusPoly chargeD0X7Y7 chargeD0X8Y0)))) (plusPoly (plusPoly (plusPoly chargeD0X8Y1 (plusPoly chargeD0X8Y2 chargeD0X8Y3)) (plusPoly chargeD0X8Y4 (plusPoly chargeD0X8Y5 chargeD0X8Y6))) (plusPoly (plusPoly chargeD0X8Y7 (plusPoly chargeD0X8Y8 chargeD0X9Y0)) (plusPoly (plusPoly chargeD0X9Y1 chargeD0X9Y2) (plusPoly chargeD0X9Y3 chargeD0X9Y4)))))) (plusPoly (plusPoly (plusPoly (plusPoly (plusPoly chargeD0X9Y5 (plusPoly chargeD0X9Y6 chargeD0X9Y7)) (plusPoly chargeD0X9Y8 (plusPoly chargeD0X9Y9 chargeD0X10Y0))) (plusPoly (plusPoly chargeD0X10Y1 (plusPoly chargeD0X10Y2 chargeD0X10Y3)) (plusPoly chargeD0X10Y4 (plusPoly chargeD0X10Y5 chargeD0X10Y6)))) (plusPoly (plusPoly (plusPoly chargeD0X10Y7 (plusPoly chargeD0X10Y8 chargeD0X11Y0)) (plusPoly chargeD0X11Y1 (plusPoly chargeD0X11Y2 chargeD0X11Y3))) (plusPoly (plusPoly chargeD0X11Y4 (plusPoly chargeD0X11Y5 chargeD0X11Y6)) (plusPoly (plusPoly chargeD0X11Y7 chargeD0X12Y0) (plusPoly chargeD0X12Y1 chargeD0X12Y2))))) (plusPoly (plusPoly (plusPoly (plusPoly chargeD0X12Y3 (plusPoly chargeD0X12Y4 chargeD0X12Y5)) (plusPoly chargeD0X12Y6 (plusPoly chargeD0X13Y0 chargeD0X13Y1))) (plusPoly (plusPoly chargeD0X13Y2 (plusPoly chargeD0X13Y3 chargeD0X13Y4)) (plusPoly chargeD0X13Y5 (plusPoly chargeD0X14Y0 chargeD0X14Y1)))) (plusPoly (plusPoly (plusPoly chargeD0X14Y2 (plusPoly chargeD0X14Y3 chargeD0X14Y4)) (plusPoly chargeD0X15Y0 (plusPoly chargeD0X15Y1 chargeD0X15Y2))) (plusPoly (plusPoly chargeD0X15Y3 (plusPoly chargeD0X16Y0 chargeD0X16Y1)) (plusPoly (plusPoly chargeD0X16Y2 chargeD0X17Y0) (plusPoly chargeD0X17Y1 chargeD0X18Y0)))))))
+
+theorem list0 : (evenFees C0 0) = [((0,0),-3976331196766234624),
+  ((1,0),-2779018291819611136),
+  ((1,1),203002259929071872),
+  ((2,0),5279488781250877440),
+  ((2,1),9413924225817755648),
+  ((2,2),5876208207331240960),
+  ((3,0),1584048427379295232),
+  ((3,1),297066868554233216),
+  ((3,2),5076737515183667200),
+  ((3,3),-190714071838994784),
+  ((4,0),-1824941606261427968),
+  ((4,1),-476869542364195968),
+  ((4,2),-897108087554908544),
+  ((4,3),-522215163678710400),
+  ((4,4),-1316996482325376256),
+  ((5,0),123949007703748192),
+  ((5,1),-191117978216721472),
+  ((5,2),371162706296058560),
+  ((5,3),-652004876279921152),
+  ((5,4),-428087281528005248),
+  ((5,5),285811635208984064),
+  ((6,0),813707107551251840),
+  ((6,1),1163616318691963392),
+  ((6,2),781929307655261824),
+  ((6,3),957951963822195840),
+  ((6,4),625541143079470592),
+  ((6,5),1612549104141610496),
+  ((6,6),89800627532174528),
+  ((7,0),954490601566992512),
+  ((7,1),4766880209347744),
+  ((7,2),638781335751037824),
+  ((7,3),-766377804285998464),
+  ((7,4),651910532037043712),
+  ((7,5),-345770396681730752),
+  ((7,6),-615118126173536256),
+  ((7,7),-425869519989086976),
+  ((8,0),-461363525698190336),
+  ((8,1),-31421428537256296),
+  ((8,2),-866250225808508032),
+  ((8,3),-717095094183788032),
+  ((8,4),-81272648639113808),
+  ((8,5),-311834602508331712),
+  ((8,6),-802059980806433280),
+  ((8,7),282063618014459040),
+  ((8,8),213599879501475968),
+  ((9,0),-296346041718139840),
+  ((9,1),-512042349942455168),
+  ((9,2),-898584810214995712),
+  ((9,3),-778934205159557760),
+  ((9,4),459694627500700800),
+  ((9,5),-544677350820164672),
+  ((9,6),58923697991954832),
+  ((9,7),600060170999408256),
+  ((9,8),490930499885936640),
+  ((9,9),-162831555007821088),
+  ((10,0),21279214428099816),
+  ((10,1),526093733528189440),
+  ((10,2),-548600241734877952),
+  ((10,3),254363226693924832),
+  ((10,4),247522082865464064),
+  ((10,5),-126899367866617920),
+  ((10,6),30269600532733164),
+  ((10,7),301529348437000960),
+  ((10,8),-210364395825001504),
+  ((11,0),160544825262192128),
+  ((11,1),-17472866910652916),
+  ((11,2),32560292239052452),
+  ((11,3),200958361591073504),
+  ((11,4),716312638305767424),
+  ((11,5),-194925722720292320),
+  ((11,6),-61856478020137296),
+  ((11,7),-307187491324639872),
+  ((12,0),13523096332484014),
+  ((12,1),277158504382454176),
+  ((12,2),-153060522084625920),
+  ((12,3),273150644307902880),
+  ((12,4),28173102927558032),
+  ((12,5),-231560343242077728),
+  ((12,6),-439348090774302912),
+  ((13,0),117258929581515232),
+  ((13,1),-48178747800840528),
+  ((13,2),319051848868423296),
+  ((13,3),424483070269455),
+  ((13,4),4159415361435335),
+  ((13,5),-316510081111474624),
+  ((14,0),55358557403956080),
+  ((14,1),147116328002360320),
+  ((14,2),73876495833394160),
+  ((14,3),75635047136178496),
+  ((14,4),-229781881519971648),
+  ((15,0),281291331910064192),
+  ((15,1),128163816071062832),
+  ((15,2),129165789307132480),
+  ((15,3),-138841661733079984),
+  ((16,0),62759095520941312),
+  ((16,1),6143422174694496),
+  ((16,2),-58099334458452904),
+  ((17,0),98531207776851024),
+  ((17,1),-91403451651625904),
+  ((18,0),-2496327981285)] := by decide +kernel
+
+theorem summary0_ok : Charged codes 0 (evenFees C0 0) summary0 := by
+  rw [list0]
+  exact (Charged.merge (Charged.merge (Charged.merge (Charged.merge (Charged.merge (Charged.merge chargeD0X0Y0_ok (Charged.merge chargeD0X1Y0_ok chargeD0X1Y1_ok)) (Charged.merge chargeD0X2Y0_ok (Charged.merge chargeD0X2Y1_ok chargeD0X2Y2_ok))) (Charged.merge (Charged.merge chargeD0X3Y0_ok (Charged.merge chargeD0X3Y1_ok chargeD0X3Y2_ok)) (Charged.merge chargeD0X3Y3_ok (Charged.merge chargeD0X4Y0_ok chargeD0X4Y1_ok)))) (Charged.merge (Charged.merge (Charged.merge chargeD0X4Y2_ok (Charged.merge chargeD0X4Y3_ok chargeD0X4Y4_ok)) (Charged.merge chargeD0X5Y0_ok (Charged.merge chargeD0X5Y1_ok chargeD0X5Y2_ok))) (Charged.merge (Charged.merge chargeD0X5Y3_ok (Charged.merge chargeD0X5Y4_ok chargeD0X5Y5_ok)) (Charged.merge (Charged.merge chargeD0X6Y0_ok chargeD0X6Y1_ok) (Charged.merge chargeD0X6Y2_ok chargeD0X6Y3_ok))))) (Charged.merge (Charged.merge (Charged.merge (Charged.merge chargeD0X6Y4_ok (Charged.merge chargeD0X6Y5_ok chargeD0X6Y6_ok)) (Charged.merge chargeD0X7Y0_ok (Charged.merge chargeD0X7Y1_ok chargeD0X7Y2_ok))) (Charged.merge (Charged.merge chargeD0X7Y3_ok (Charged.merge chargeD0X7Y4_ok chargeD0X7Y5_ok)) (Charged.merge chargeD0X7Y6_ok (Charged.merge chargeD0X7Y7_ok chargeD0X8Y0_ok)))) (Charged.merge (Charged.merge (Charged.merge chargeD0X8Y1_ok (Charged.merge chargeD0X8Y2_ok chargeD0X8Y3_ok)) (Charged.merge chargeD0X8Y4_ok (Charged.merge chargeD0X8Y5_ok chargeD0X8Y6_ok))) (Charged.merge (Charged.merge chargeD0X8Y7_ok (Charged.merge chargeD0X8Y8_ok chargeD0X9Y0_ok)) (Charged.merge (Charged.merge chargeD0X9Y1_ok chargeD0X9Y2_ok) (Charged.merge chargeD0X9Y3_ok chargeD0X9Y4_ok)))))) (Charged.merge (Charged.merge (Charged.merge (Charged.merge (Charged.merge chargeD0X9Y5_ok (Charged.merge chargeD0X9Y6_ok chargeD0X9Y7_ok)) (Charged.merge chargeD0X9Y8_ok (Charged.merge chargeD0X9Y9_ok chargeD0X10Y0_ok))) (Charged.merge (Charged.merge chargeD0X10Y1_ok (Charged.merge chargeD0X10Y2_ok chargeD0X10Y3_ok)) (Charged.merge chargeD0X10Y4_ok (Charged.merge chargeD0X10Y5_ok chargeD0X10Y6_ok)))) (Charged.merge (Charged.merge (Charged.merge chargeD0X10Y7_ok (Charged.merge chargeD0X10Y8_ok chargeD0X11Y0_ok)) (Charged.merge chargeD0X11Y1_ok (Charged.merge chargeD0X11Y2_ok chargeD0X11Y3_ok))) (Charged.merge (Charged.merge chargeD0X11Y4_ok (Charged.merge chargeD0X11Y5_ok chargeD0X11Y6_ok)) (Charged.merge (Charged.merge chargeD0X11Y7_ok chargeD0X12Y0_ok) (Charged.merge chargeD0X12Y1_ok chargeD0X12Y2_ok))))) (Charged.merge (Charged.merge (Charged.merge (Charged.merge chargeD0X12Y3_ok (Charged.merge chargeD0X12Y4_ok chargeD0X12Y5_ok)) (Charged.merge chargeD0X12Y6_ok (Charged.merge chargeD0X13Y0_ok chargeD0X13Y1_ok))) (Charged.merge (Charged.merge chargeD0X13Y2_ok (Charged.merge chargeD0X13Y3_ok chargeD0X13Y4_ok)) (Charged.merge chargeD0X13Y5_ok (Charged.merge chargeD0X14Y0_ok chargeD0X14Y1_ok)))) (Charged.merge (Charged.merge (Charged.merge chargeD0X14Y2_ok (Charged.merge chargeD0X14Y3_ok chargeD0X14Y4_ok)) (Charged.merge chargeD0X15Y0_ok (Charged.merge chargeD0X15Y1_ok chargeD0X15Y2_ok))) (Charged.merge (Charged.merge chargeD0X15Y3_ok (Charged.merge chargeD0X16Y0_ok chargeD0X16Y1_ok)) (Charged.merge (Charged.merge chargeD0X16Y2_ok chargeD0X17Y0_ok) (Charged.merge chargeD0X17Y1_ok chargeD0X18Y0_ok)))))))
+
+end XY.Square.Layers.Both.Sheet.Trace

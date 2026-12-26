@@ -1,0 +1,32 @@
+module
+
+public import Bilayer.Gates.Complete
+public import Bilayer.Below.Expense.Up
+public import Bilayer.Below.Expense.Down
+public import Bilayer.Below.Expense.Regular
+public import Bilayer.Below.Expense.Saving
+
+@[expose] public section
+noncomputable section
+
+namespace Bilayer.Triplet.Cluster.Diagram.Slices.Below
+open Diagram.Compact Weighted Gates Overlap Stamp
+open Wide7 (mask stock localData)
+
+set_option maxRecDepth 1200000
+set_option maxHeartbeats 0
+set_option Elab.async false
+
+theorem quote_ok : ordinary * unit + Gates.Deep.gross pre post + totalRound * unit ≤
+    (Below.cap + retained) * unit := by
+  decide +kernel
+
+theorem check : Gates.Deep.checkGrid 7 mask subtotalPlan upGrid downGrid Below.cap :=
+  Gates.Deep.assemble_grid up_marks down_marks front_due mask_after overhead savings quote_ok
+
+theorem quoted : due 7 mask
+    (Gates.Deep.statement gateUnits watchPoints 6 left rightHand
+      (left ++ rightHand ++ middle) bottom leftFee rightFee middleFee charges cuts) ≤ Below.cap :=
+  Gates.Deep.check_ok check
+
+end Bilayer.Triplet.Cluster.Diagram.Slices.Below

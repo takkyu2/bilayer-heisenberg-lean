@@ -1,0 +1,37 @@
+module
+
+public import Bilayer.Ladder.Data.SpurLabels
+
+@[expose] public section
+noncomputable section
+
+open Matrix SquareBand.Strip SquareBand.Strip.Lanes SquareBand.Strip.Test
+open scoped Kronecker
+
+set_option maxRecDepth 20000
+set_option maxHeartbeats 200000000
+set_option Elab.async false
+set_option exponentiation.threshold 1048576
+
+namespace SquareBand.Input.Spur
+
+open SquareBand.Film
+
+def L0p0 := inlet0
+theorem tapeL0p0 : Tape true false (dropEdge true (dropEdge true (dropEdge true (leftPart table false 2))))
+    (dropEdge true (dropEdge true (dropEdge true (leftPart table false 2)))) rho0 L0p0 :=
+  Tape.zero enter0
+
+def L0p1 := quartet 32 0 5 L0p0
+  (openLetters 32 true false raw0 (initial 2)) (openLetters 32 true false raw0 (initial 2))
+theorem tapeL0p1 : Tape true false (dropEdge true (dropEdge true (leftPart table false 2)))
+    (dropEdge true (dropEdge true (leftPart table false 2))) rho0 L0p1 :=
+  Tape.advance (g := 5) tapeL0p0 tag0 tag0 (by decide) (by decide) (by decide +kernel)
+
+def L0p2 := quartet 32 1 7 L0p1
+  (openLetters 32 true false raw1 (initial 2)) (openLetters 32 true false raw1 (initial 2))
+theorem tapeL0p2 : Tape true false (dropEdge true (leftPart table false 2))
+    (dropEdge true (leftPart table false 2)) rho0 L0p2 :=
+  Tape.advance (g := 7) tapeL0p1 tag1 tag1 (by decide) (by decide) (by decide +kernel)
+
+end SquareBand.Input.Spur

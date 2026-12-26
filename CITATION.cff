@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this Lean 4 formalization, please cite it using these metadata."
+title: "Rigorous Néel Order and Rung-Singlet Gap in the Bilayer Square-Lattice Spin-1/2 Heisenberg Model (Lean 4 Formalization)"
+type: software
+authors:
+  - family-names: Misaki
+    given-names: Kou
+    affiliation: "Sakana AI"
+    orcid: "https://orcid.org/0009-0002-7439-7066"
+repository-code: "https://github.com/takkyu2/bilayer-heisenberg-lean"
+license: Apache-2.0
+keywords:
+  - Lean 4
+  - Mathlib
+  - formal verification
+  - quantum spin systems
+  - bilayer square lattice
+  - Heisenberg antiferromagnet
+  - Néel order
+  - optical Drude weight
+  - rung-singlet phase
+  - spectral gap
+  - reflection positivity
+  - quantum phase transition

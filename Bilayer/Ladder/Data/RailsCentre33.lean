@@ -1,0 +1,31 @@
+module
+
+public import Bilayer.Ladder.Data.RailsWingL3
+public import Bilayer.Ladder.Data.RailsPayment30
+
+@[expose] public section
+noncomputable section
+
+open Matrix SquareBand.Strip SquareBand.Strip.Lanes SquareBand.Strip.Test
+open scoped Kronecker
+
+set_option maxRecDepth 20000
+set_option maxHeartbeats 200000000
+set_option Elab.async false
+set_option exponentiation.threshold 1048576
+
+namespace SquareBand.Input.Rails
+
+open SquareBand.Film
+def centre33 := quartet 32 2 9 L3p2
+  (openLetters 32 true true raw1 (initial 2)) (openLetters 32 true true raw1 (initial 2))
+
+theorem paid33 : approved 32 2 9 L3p2
+  (openLetters 32 true true raw1 (initial 2)) (openLetters 32 true true raw1 (initial 2)) = true := by decide +kernel
+
+theorem middle33 :
+    Tape true true (leftPart table true 2) (leftHit table true true 2 none)
+      rho1 centre33 :=
+  last_tape (a := none) tapeL3p2 tag1 tag1 (by decide) (by decide) paid33
+
+end SquareBand.Input.Rails
